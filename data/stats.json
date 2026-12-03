@@ -1,0 +1,91 @@
+{
+  "input_file": "data\\raw_rollouts.jsonl",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.8,
+  "seed_range": [
+    0,
+    23
+  ],
+  "num_tasks": 24,
+  "rollouts_per_task": 4,
+  "total_rollouts": 96,
+  "v1_pass_count": 68,
+  "v1_pass_rate": 0.7083,
+  "v2_pass_count": 68,
+  "v2_pass_rate": 0.7083,
+  "v1_only_pass_count": 0,
+  "kept_before_dedupe": 68,
+  "kept_after_dedupe": 64,
+  "duplicate_pass_removed": 4,
+  "rejected_count": 28,
+  "dpo_pairs_count": 6,
+  "tasks_with_at_least_1_pass": 18,
+  "tasks_mixed_pass_fail": 3,
+  "tasks_all_pass": 15,
+  "tasks_all_fail": 6,
+  "failure_reasons": {
+    "PASS": 68,
+    "FAIL_PRIMARY_MISMATCH": 24,
+    "FAIL_SQL_ERROR": 3,
+    "FAIL_NO_SQL_BLOCK": 1
+  },
+  "by_template": {
+    "category_rank_shift_h1_h2": {
+      "total_rollouts": 12,
+      "v2_pass": 0,
+      "v2_pass_rate": 0.0,
+      "kept_after_dedupe": 0,
+      "rejected": 12
+    },
+    "cross_category_basket_pairs": {
+      "total_rollouts": 12,
+      "v2_pass": 9,
+      "v2_pass_rate": 0.75,
+      "kept_after_dedupe": 5,
+      "rejected": 3
+    },
+    "customer_interorder_gaps": {
+      "total_rollouts": 12,
+      "v2_pass": 12,
+      "v2_pass_rate": 1.0,
+      "kept_after_dedupe": 12,
+      "rejected": 0
+    },
+    "first_vs_repeat_tier_share": {
+      "total_rollouts": 12,
+      "v2_pass": 12,
+      "v2_pass_rate": 1.0,
+      "kept_after_dedupe": 12,
+      "rejected": 0
+    },
+    "monthly_mom_calendar_growth": {
+      "total_rollouts": 12,
+      "v2_pass": 0,
+      "v2_pass_rate": 0.0,
+      "kept_after_dedupe": 0,
+      "rejected": 12
+    },
+    "order_net_profit_by_city": {
+      "total_rollouts": 12,
+      "v2_pass": 12,
+      "v2_pass_rate": 1.0,
+      "kept_after_dedupe": 12,
+      "rejected": 0
+    },
+    "pareto_cumulative_products": {
+      "total_rollouts": 12,
+      "v2_pass": 11,
+      "v2_pass_rate": 0.9167,
+      "kept_after_dedupe": 11,
+      "rejected": 1
+    },
+    "second_highest_spender_per_city": {
+      "total_rollouts": 12,
+      "v2_pass": 12,
+      "v2_pass_rate": 1.0,
+      "kept_after_dedupe": 12,
+      "rejected": 0
+    }
+  },
+  "audit_sample_size": 20
+}
